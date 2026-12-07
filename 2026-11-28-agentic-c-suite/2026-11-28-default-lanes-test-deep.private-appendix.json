@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "request_id": "0a84f0e8-1af6-45e5-b067-fc00d11847be",
+  "as_of": "2026-11-28",
+  "appendix": {
+    "asOf": "2026-11-28",
+    "limits": {
+      "maxFindings": 20,
+      "maxExcerptCharacters": 1200,
+      "maxResourceUrlsPerFinding": 8
+    },
+    "findings": [
+      {
+        "id": "ev_c263f82749f5498da5842f70",
+        "lane": "private_cortex",
+        "title": "PyTorch Day Japan Brings Open-Source AI to Tokyo",
+        "author": null,
+        "excerpt": "PyTorch Day Japan Brings Open-Source AI to Tokyo The program's scope across vLLM, DeepSpeed, Ray, Helion, and Safetensors reflects how mature the open-source AI stack has become ( \"PyTorch Day Japan 2026 Comes to Tokyo on December 10\"). These are not hobbyist tools; they are production-grade inference and training frameworks used at scale. This matters because AI agent reliability and hallucination management in production remains the top enterprise challenge, cited by 55.4% of AI decision-makers . Events like PyTorch Day Japan give practition",
+        "sourceRef": "cortex://research-discoveries/29f82314-6254-450a-b01b-7217cd97956e",
+        "contentRef": "cortex://research-discoveries/29f82314-6254-450a-b01b-7217cd97956e",
+        "publishedAt": "2026-09-18T12:00:00+00:00",
+        "retrievedAt": "2026-11-28T07:52:09.867Z",
+        "resourceUrls": [
+          "https://futurumgroup.com/insights/pytorch-day-japan-brings-open-source-ai-to-tokyo"
+        ],
+        "sourcePackId": "mode-cortex",
+        "contentSha256": "3d7eefc31a1c604aa8fe5f571ee0856e169ce225712074c1746875bdf6adc5d4"
+      }
+    ],
+    "handling": {
+      "access": "authenticated_agent_only",
+      "storage": "restricted",
+      "publicReportUse": "prohibited",
+      "externalProviderUse": "prohibited"
+    },
+    "adapterId": "ora-cortex-braintied",
+    "truncated": false,
+    "profileRef": null,
+    "visibility": "trusted_local",
+    "totalEvidenceCount": 1,
+    "includedFindingCount": 1
+  }
+}

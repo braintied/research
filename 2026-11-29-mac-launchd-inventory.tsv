@@ -1,0 +1,75 @@
+com.braintied.agent-qa	idle	ka=	int=1800	/bin/bash ~/.ora-local/agent-qa-check.sh kit-0
+com.braintied.agent-session-ingest	run	ka=true	int=	/bin/sh ~/.ora-local/watchtower/launchd/com.braintied.agent-session-ingest.sh
+com.braintied.caffeinate	run	ka=true	int=	/usr/bin/caffeinate -si
+com.braintied.capability-inventory-sync	idle	ka=	int= cal={"Hour":9,"Minute":55}	/bin/bash -lc cd "$HOME/.local/lib/ora-platform" && exec node scripts/research/sync-capability-inventory.mjs
+com.braintied.cloudflared-imessage	unloaded	ka=true	int=	/opt/homebrew/bin/cloudflared tunnel --config ~/.cloudflared/config-imessage-braintied-local.yml run
+com.braintied.cost-balance-probe	idle	ka=	int= cal={"Hour":9,"Minute":45}	/bin/bash -lc exec /usr/bin/env node "$HOME/.agents/probes/cost-balance/probe.mjs"
+com.braintied.credential-history-audit	idle	ka=	int= cal={"Weekday":1,"Hour":11,"Minute":0}	/bin/bash ~/.agents/scripts/credential-history-audit.sh
+com.braintied.figma-mcp	run	ka=true	int=	/bin/bash -lc exec "$HOME/.agents/scripts/figma-mcp-serve"
+com.braintied.full-suite-nightly	unloaded	ka=	int= cal={"Hour":2,"Minute":30}	/bin/bash ~/.agents/scripts/full-suite nightly
+com.braintied.full-suite-poll	run	ka=	int=600	/bin/bash ~/.agents/scripts/full-suite poll
+com.braintied.higgsfield-credit-watch	idle	ka=	int= cal={"Hour":9,"Minute":35}	/usr/bin/python3 ~/.agents/scripts/higgsfield-credit-watch.py
+com.braintied.kit-0	unloaded	ka=true	int=	/bin/bash ~/.ora-local/boot-kit0.sh
+com.braintied.kit-autopilot	idle	ka=	int=120	/bin/bash ~/.agents/scripts/kit-autopilot.sh
+com.braintied.knowledge-embed-backfill	idle	ka=	int=3600	/opt/homebrew/bin/node ~/.agents/scripts/knowledge-embed-backfill.mjs --limit 400
+com.braintied.kulti-workhorse	run	ka=true	int=	/bin/bash ~/Development/kulti/scripts/workhorse-up.sh --supervise
+com.braintied.land-plans	idle	ka=	int= cal={"Hour":4,"Minute":15}	/opt/homebrew/bin/python3 ~/.claude/scripts/land-plans.py --apply
+com.braintied.launchd-coverage	idle	ka=	int= cal={"Weekday":1,"Hour":11,"Minute":10}	/bin/bash ~/.agents/scripts/launchd-coverage.sh
+com.braintied.locale-env	idle	ka=	int=3600	/bin/sh ~/.agents/scripts/launchd-locale-env.sh
+com.braintied.log-rotate	idle	ka=	int=21600	/bin/bash ~/.local/bin/braintied-rotate-logs.sh
+com.braintied.mac-timezone-report	idle	ka=	int=900	~/.local/bin/mac-timezone-report --user-id 47ca98cd-da30-4602-90d0-d554e3b33b93
+com.braintied.mantra-portal-backup-health	idle	ka=	int= cal={"Hour":8,"Minute":40}	/bin/bash ~/.agents/scripts/mantra-portal-backup-health.sh
+com.braintied.marketplace-mcp	run	ka=true	int=	/bin/bash -lc exec "$HOME/.agents/scripts/marketplace-mcp-serve"
+com.braintied.marketplace-watch	idle	ka=	int=21600	/bin/bash -lc exec /usr/bin/env node "$HOME/.agents/mcp/marketplace/watch-run.mjs" --limit 20
+com.braintied.meeting-followup-runner	idle	ka=	int=300	/bin/bash ~/.claude/skills/partner-meeting-followup/scripts/followup-runner.sh --once
+com.braintied.mycelium-freshness	idle	ka=	int= cal={"Weekday":1,"Hour":9,"Minute":50}	/bin/bash ~/.agents/scripts/mycelium-freshness.sh
+com.braintied.netuse	idle	ka=	int=60	/bin/bash -lc exec /usr/bin/env python3 "$HOME/.agents/scripts/netuse" sample
+com.braintied.openclaw-upgrade-lane	idle	ka=	int=1800	/bin/bash -c "$HOME/.local/lib/ora-platform/scripts/openclaw-upgrade-lane.sh"
+com.braintied.ora-pgbouncer-proxy	run	ka=true	int=	/opt/homebrew/bin/fly proxy 16432:6432 -a ora-pgbouncer
+com.braintied.ora-platform-refresh	idle	ka=	int= cal={"Hour":9,"Minute":20}	/bin/bash -lc "$HOME/.local/lib/ora-platform/refresh.sh"
+com.braintied.package-drift-audit	idle	ka=	int= cal={"Hour":9,"Minute":40,"Weekday":1}	/bin/bash ~/.agents/scripts/package-drift-audit.sh
+com.braintied.parlor-migration-provenance	idle	ka=	int= cal={"Hour":10,"Minute":25,"Weekday":1}	/bin/bash ~/.agents/scripts/parlor-migration-provenance-audit.sh
+com.braintied.parlor-recover-brightdata	idle	ka=SuccessfulExit	int=	/bin/bash ~/.agents/scripts/parlor-recover-brightdata.sh run
+com.braintied.person-corpus-refresh-tucker	idle	ka=	int= cal={"Weekday":0,"Hour":3,"Minute":20}	/bin/bash ~/.agents/scripts/person-corpus-refresh.sh ~/.agents/state/person-corpus/tucker-hamilton.env
+com.braintied.plan-router	run	ka=SuccessfulExit	int=	/bin/bash -lc set -euo pipefail; test -f "$HOME/.config/plan-router/token.env" || { echo "plan-router: missing
+com.braintied.playa-art-ingest	idle	ka=	int= cal={"Minute":5}	/bin/bash ~/.agents/scripts/playa-art-ingest.sh
+com.braintied.prompt-craft-sync	idle	ka=	int=1800	/bin/bash -lc $HOME/.agents/scripts/prompt-craft-sync.sh
+com.braintied.repo-cache-clean	idle	ka=	int= cal={"Weekday":1,"Hour":10,"Minute":40}	/bin/bash ~/.agents/scripts/repo-cache-clean.sh --dry-run
+com.braintied.repo-hygiene-audit	idle	ka=	int= cal={"Weekday":1,"Hour":10,"Minute":10}	/bin/bash ~/.agents/scripts/repo-hygiene-audit.sh
+com.braintied.sentigen-apple-contacts-sync	idle	ka=	int= cal={"Hour":4,"Minute":17}	/bin/bash ~/Development/.worktrees/sentigen-apple-contacts-runner/scripts/apple-contacts-sync-run.sh --workspa
+com.braintied.sentigen-module-map-freshness	idle	ka=	int= cal={"Hour":3,"Minute":47}	/bin/bash ~/Development/Sentigen-App/scripts/check-module-map-freshness.sh --committed
+com.braintied.sentigen.recording-intake	idle	ka=	int=900	/bin/zsh -lc cd ~/Development/Sentigen-App && pnpm -s tsx scripts/watch-recordings.ts --folder ~/Movies/Meetin
+com.braintied.session-verdict-sample	idle	ka=	int= cal={"Hour":4,"Minute":35}	~/.agents/scripts/session-verdict-sample.mjs --yes --limit 10
+com.braintied.spine-rates	idle	ka=	int= cal={"Hour":10,"Minute":5}	/bin/bash -lc exec "$HOME/.local/lib/ora-platform/scripts/spine-rates-daily.sh"
+com.braintied.supabase-anon-exposure	idle	ka=	int= cal={"Weekday":1,"Hour":10,"Minute":40}	/bin/bash ~/.agents/scripts/supabase-anon-exposure-audit.sh
+com.braintied.supervisor-daemons	idle	ka=	int=180	/opt/homebrew/bin/supervisor watch ~/.local/lib/ora-supervisor/supervisor-daemons/ora-pgbouncer-proxy.json ~/.
+com.braintied.tailscaled-user	run	ka=true	int=	/opt/homebrew/opt/tailscale/bin/tailscaled --tun=userspace-networking --socks5-server=localhost:1055 --state=~
+com.braintied.telnyx-port-watch	idle	ka=	int= cal=[{"Hour":8,"Minute":15},{"Hour":11,"Minu	/bin/bash ~/.agents/scripts/telnyx-port-watch.sh
+com.braintied.travel-watch	idle	ka=	int= cal={"Hour":9,"Minute":0}	~/bin/travel-watch check
+com.braintied.utl20-build-runner	run	ka=true	int=	~/Development/UnlockingTheLast20Percent/tmp/guide/.venv/bin/python ~/Development/UnlockingTheLast20Percent/tmp
+com.braintied.utl20-guide-agent	run	ka=true	int=	~/Development/UnlockingTheLast20Percent/tmp/guide/.venv/bin/python ~/Development/UnlockingTheLast20Percent/tmp
+com.braintied.vault-backup	idle	ka=	int= cal={"Hour":3,"Minute":30}	/bin/bash -c set -euo pipefail; cd "$HOME/Development/.worktrees/vault-backup-main"; git fetch -q origin main;
+com.braintied.vendor-model-watch	idle	ka=	int= cal={"Hour":9,"Minute":20}	/usr/bin/python3 ~/.agents/scripts/vendor-model-watch.py
+com.braintied.vercel-fleet-audit	idle	ka=	int= cal={"Weekday":1,"Hour":9,"Minute":15}	/bin/bash ~/.agents/scripts/vercel-fleet-audit.sh
+com.braintied.watchtower-capture-sweep	idle	ka=	int=3600	/bin/bash ~/.ora-local/watchtower/bin/capture-sweep.sh --days 3
+com.braintied.watchtower-floor-snapshot	idle	ka=	int=300	/opt/homebrew/bin/node ~/.local/share/watchtower/floor-flush/flush-floor-snapshot.mjs
+com.braintied.watchtower-flush	idle	ka=	int=300	/bin/bash ~/.claude/hooks/lib/flush-buffer.sh
+com.braintied.watchtower-grok-refresh	idle	ka=	int=21600	/bin/bash ~/Development/ora-mission-runner/scripts/watchtower/ops/grok-oauth-refresh.sh
+com.braintied.watchtower-manage	run	ka=true	int=	/bin/sh ~/.ora-local/watchtower/launchd/com.braintied.watchtower-manage.sh
+com.braintied.watchtower-mission-runner	run	ka=true	int=	/bin/bash ~/Development/ora-mission-runner/scripts/watchtower/ops/mission-runner.sh
+com.braintied.worktree-prune	run	ka=	int= cal={"Hour":10,"Minute":30}	/bin/bash ~/.agents/scripts/worktree-prune-weekly.sh
+ai.ora.cost.sentigen-parity-check	idle	ka=	int= cal={"Hour":9,"Minute":30}	~/.ora-ops/sentigen-cortex-parity-check.sh
+ai.ora.cost.vendor-monthly-sync	idle	ka=	int= cal={"Hour":8,"Minute":15}	~/.ora-ops/sync-vendor-monthly-spend.sh
+ai.ora.kimi-key-router	run	ka=true	int=	/opt/homebrew/bin/node ~/.local/share/kimi-router/bin/kimi-router.mjs
+ai.ora.watchtower.pr-steward	unloaded	ka=	int=180	/bin/bash -c set -a; source "$HOME/.config/watchtower/env" 2>/dev/null; source "$HOME/.config/watchtower/workh
+ai.ora.watchtower.runner-1	unloaded	ka=true	int=	/bin/bash -lc cd ~/.local/lib/ora-platform && npx tsx scripts/watchtower/runner.ts
+ai.ora.watchtower.runner-2	unloaded	ka=true	int=	/bin/bash -lc cd ~/.local/lib/ora-platform && npx tsx scripts/watchtower/runner.ts
+ai.ora.watchtower.runner-3	unloaded	ka=true	int=	/bin/bash -lc cd ~/.local/lib/ora-platform && npx tsx scripts/watchtower/runner.ts
+ai.ora.watchtower.term-host-tunnel	run	ka=true	int=	/opt/homebrew/bin/cloudflared tunnel --config ~/.cloudflared/config-term-host.yml run
+ai.ora.watchtower.term-host	run	ka=true	int=	/bin/sh ~/.local/share/watchtower/term-host/launcher.sh
+ai.braintied.claude-max-bridge	run	ka=true	int=	/bin/bash -c set -a && source ~/.ora-local/claude-max-bridge.env && set +a && exec /usr/local/bin/node ~/.loca
+ai.braintied.claude-max-tunnel	run	ka=true	int=	/opt/homebrew/bin/cloudflared tunnel --config ~/.cloudflared/config-claude-max.yml run
+ai.braintied.xai-oauth-bridge	run	ka=true	int=	/bin/bash -lc set -a; source "$HOME/.ora-local/xai-oauth-bridge.env" 2>/dev/null; set +a; exec /usr/bin/caffei
+ai.braintied.xai-oauth-sync	idle	ka=	int=3600	/usr/local/bin/node ~/bin/xai-oauth-sync --fly
+ai.galen.profile-regen	idle	ka=	int= cal={"Weekday":0,"Hour":6,"Minute":0}	/opt/homebrew/bin/node ~/.claude/scripts/regen-galen-profile.mjs
+ai.galen.studio-video-runner	run	ka=true	int=	~/Development/Swishh/services/local-media-worker/.venv/bin/python ~/Development/.worktrees/swishh-studio-runne

@@ -1,0 +1,646 @@
+{
+  "mode": "internal",
+  "package_version": "7.2.2",
+  "request_id": "0a84f0e8-1af6-45e5-b067-fc00d11847be",
+  "durable_run_id": "8d0263d8-911f-4b30-bfb0-4ba1ac0b7094",
+  "execution_protocol": "2",
+  "started_at": "2026-11-28T07:56:27.324Z",
+  "finished_at": "2026-11-28T08:00:34.268Z",
+  "duration_ms": 246939,
+  "kind": "deep",
+  "engine": "pipeline",
+  "requested_max_cost_usd": 1,
+  "requested_recency_days": null,
+  "profile_ref": null,
+  "profile_mode": null,
+  "as_of": "2026-11-28",
+  "source_modes": null,
+  "timeout_seconds": 3600,
+  "applied_max_cost_usd": 1,
+  "cost_usd": 0.16470194999999996,
+  "synthesis_model": null,
+  "word_count": 4131,
+  "quote_count": 860,
+  "bibliography_count": 20,
+  "bibliography": [
+    {
+      "title": "GitHub - alirezarezvani/claude-skills: 410 Claude Code skills & agent...",
+      "author": "",
+      "provider": "searxng",
+      "scraped_at": "2026-11-28T07:53:46.836Z",
+      "source_url": "https://github.com/alirezarezvani/claude-skills",
+      "citation_anchor": "[^1]"
+    },
+    {
+      "title": "We're running a startup where the CEO, CPO, and CMO are all Claude-based AI agents. Here's what actually works.",
+      "author": "u/SocketSnap",
+      "provider": "reddit",
+      "scraped_at": "2026-11-28T07:53:46.836Z",
+      "source_url": "https://www.reddit.com/r/ClaudeAI/comments/1r2d37r/were_running_a_startup_where_the_ceo_cpo_and_cmo/",
+      "published_at": "2026-02-11T23:19:44.000Z",
+      "citation_anchor": "[^2]"
+    },
+    {
+      "title": "Founders and CTOs: what's actually working with AI agents in production, and what turned out to be hype?",
+      "author": "u/rocketeams",
+      "provider": "reddit",
+      "scraped_at": "2026-11-28T07:53:46.836Z",
+      "source_url": "https://www.reddit.com/r/AI_Agents/comments/1y6t3zj/founders_and_ctos_whats_actually_working_with_ai/",
+      "published_at": "2026-11-27T13:20:23.000Z",
+      "citation_anchor": "[^3]"
+    },
+    {
+      "title": "AStarStartup/AStartupCookbook",
+      "author": "AStarStartup",
+      "provider": "github",
+      "scraped_at": "2026-11-28T07:53:46.836Z",
+      "source_url": "https://github.com/AStarStartup/AStartupCookbook",
+      "published_at": "2026-10-13T17:38:47.000Z",
+      "citation_anchor": "[^4]"
+    },
+    {
+      "title": "I put humans under AI managers on my startup's org chart this week. I will not promote. (I will NOT promote).",
+      "author": "u/USRaven",
+      "provider": "reddit",
+      "scraped_at": "2026-11-28T07:53:46.836Z",
+      "source_url": "https://www.reddit.com/r/startups/comments/1y540of/i_put_humans_under_ai_managers_on_my_startups_org/",
+      "published_at": "2026-11-25T10:25:10.000Z",
+      "citation_anchor": "[^5]"
+    },
+    {
+      "title": "Paperclip – The app people use to manage AI agents for work",
+      "author": "",
+      "provider": "searxng",
+      "scraped_at": "2026-11-28T07:53:46.836Z",
+      "source_url": "https://paperclip.ing/",
+      "citation_anchor": "[^6]"
+    },
+    {
+      "title": "fortydaemon/agent-ceo",
+      "author": "fortydaemon",
+      "provider": "github",
+      "scraped_at": "2026-11-28T07:53:46.836Z",
+      "source_url": "https://github.com/fortydaemon/agent-ceo",
+      "published_at": "2026-11-07T19:43:26.000Z",
+      "citation_anchor": "[^7]"
+    },
+    {
+      "title": "JOINCLASS/ai-ceo-framework",
+      "author": "JOINCLASS",
+      "provider": "github",
+      "scraped_at": "2026-11-28T07:53:46.836Z",
+      "source_url": "https://github.com/JOINCLASS/ai-ceo-framework",
+      "published_at": "2026-11-28T07:05:44.000Z",
+      "citation_anchor": "[^8]"
+    },
+    {
+      "title": "ForeactLabs/OpenExecutive",
+      "author": "ForeactLabs",
+      "provider": "github",
+      "scraped_at": "2026-11-28T07:53:46.836Z",
+      "source_url": "https://github.com/ForeactLabs/OpenExecutive",
+      "published_at": "2026-11-28T03:14:56.000Z",
+      "citation_anchor": "[^9]"
+    },
+    {
+      "title": "Lesson from running my one-person business with AI agents: writing down my decisions mattered more than the tools",
+      "author": "u/jonathanmalkin",
+      "provider": "reddit",
+      "scraped_at": "2026-11-28T07:53:46.836Z",
+      "source_url": "https://www.reddit.com/r/Solopreneur/comments/1x7usy6/lesson_from_running_my_oneperson_business_with_ai/",
+      "published_at": "2026-10-16T23:06:04.000Z",
+      "citation_anchor": "[^10]"
+    },
+    {
+      "title": "Can an AI agent be your CEO? (Journalist Evan Ratliff) | Pioneers of AI",
+      "author": "",
+      "provider": "tavily",
+      "scraped_at": "2026-11-28T07:53:46.836Z",
+      "source_url": "https://www.youtube.com/watch?v=KiSTdXdWSgA",
+      "citation_anchor": "[^11]"
+    },
+    {
+      "title": "How effective is your AI agent? 9 benchmarks to consider…",
+      "author": "",
+      "provider": "searxng",
+      "scraped_at": "2026-11-28T07:53:46.836Z",
+      "source_url": "https://www.techtarget.com/it-infrastructure/tip/How-effective-is-your-AI-agent-9-benchmarks-to-consider",
+      "citation_anchor": "[^12]"
+    },
+    {
+      "title": "GitHub - VoltAgent/awesome-agent-skills: A curated collection of...",
+      "author": "",
+      "provider": "searxng",
+      "scraped_at": "2026-11-28T07:53:46.836Z",
+      "source_url": "https://github.com/VoltAgent/awesome-agent-skills",
+      "citation_anchor": "[^13]"
+    },
+    {
+      "title": "An AI CEO, three weeks, 230 people, 0 revenue. F**k me. Let's start again",
+      "author": "u/Particular-Sea2005",
+      "provider": "reddit",
+      "scraped_at": "2026-11-28T07:53:46.836Z",
+      "source_url": "https://www.reddit.com/r/EntrepreneurRideAlong/comments/1xdcoa8/an_ai_ceo_three_weeks_230_people_0_revenue_fk_me/",
+      "published_at": "2026-10-23T12:29:17.000Z",
+      "citation_anchor": "[^14]"
+    },
+    {
+      "title": "Our \"autonomous\" AI company went 26 hours without its CEO agent. The CEO was fine. My laptop was asleep.",
+      "author": "u/Icy_Comfort_6220",
+      "provider": "reddit",
+      "scraped_at": "2026-11-28T07:53:46.836Z",
+      "source_url": "https://www.reddit.com/r/AI_Agents/comments/1xhmptg/our_autonomous_ai_company_went_26_hours_without/",
+      "published_at": "2026-10-28T12:29:08.000Z",
+      "citation_anchor": "[^15]"
+    },
+    {
+      "title": "Feels like our CEO is running the company off AI hallucinations… anyone else?",
+      "author": "u/willxthexthrill",
+      "provider": "reddit",
+      "scraped_at": "2026-11-28T07:53:46.836Z",
+      "source_url": "https://www.reddit.com/r/sales/comments/1sszt9t/feels_like_our_ceo_is_running_the_company_off_ai/",
+      "published_at": "2026-04-22T22:04:33.000Z",
+      "citation_anchor": "[^16]"
+    },
+    {
+      "title": "No my dear CFO AI isn’t going to do that for us",
+      "author": "u/StarFire82",
+      "provider": "reddit",
+      "scraped_at": "2026-11-28T07:53:46.836Z",
+      "source_url": "https://www.reddit.com/r/Accounting/comments/1xtwc9o/no_my_dear_cfo_ai_isnt_going_to_do_that_for_us/",
+      "published_at": "2026-11-11T22:55:13.000Z",
+      "citation_anchor": "[^17]"
+    },
+    {
+      "title": "Anyone from real companies actually using AI agents for accounting?",
+      "author": "u/esnuus",
+      "provider": "reddit",
+      "scraped_at": "2026-11-28T07:53:46.836Z",
+      "source_url": "https://www.reddit.com/r/CFO/comments/1y1qv7p/anyone_from_real_companies_actually_using_ai/",
+      "published_at": "2026-11-21T07:11:35.000Z",
+      "citation_anchor": "[^18]"
+    },
+    {
+      "title": "We documented every time our 6-AI-agent team broke itself — free guide, real incidents only",
+      "author": "u/IllEntertainment585",
+      "provider": "reddit",
+      "scraped_at": "2026-11-28T07:53:46.836Z",
+      "source_url": "https://www.reddit.com/r/LangChain/comments/1rrsf09/we_documented_every_time_our_6aiagent_team_broke/",
+      "published_at": "2026-03-12T14:34:46.000Z",
+      "citation_anchor": "[^19]"
+    },
+    {
+      "title": "Enterprise AI adoption in 2026: Why 79% face challenges despite...",
+      "author": "",
+      "provider": "searxng",
+      "scraped_at": "2026-11-28T07:53:46.836Z",
+      "source_url": "https://www.linkedin.com/posts/ascendios-ai-llc_enterprise-ai-adoption-in-2026-why-79-face-activity-7467312087648776193-Q0uc",
+      "citation_anchor": "[^20]"
+    }
+  ],
+  "gaps": [
+    "source.x: no source-validated evidence was available after refinement.",
+    "source.youtube: no source-validated evidence was available after refinement.",
+    "source.community: no source-validated evidence was available after refinement.",
+    "A.2: no source-validated evidence was available after refinement.",
+    "A.4: no source-validated evidence was available after refinement.",
+    "B.2: no source-validated evidence was available after refinement.",
+    "B.3: no source-validated evidence was available after refinement.",
+    "E.2: no source-validated evidence was available after refinement."
+  ],
+  "grounding": {
+    "ratio": 1,
+    "passed": true,
+    "status": "validated",
+    "quality": "strong",
+    "hallucinated": [],
+    "total_citations": 20,
+    "valid_citations": 20
+  },
+  "grounding_quality": "strong",
+  "grounding_passed": true,
+  "answer_quality": {
+    "passed": true,
+    "status": "answered",
+    "questions": [
+      {
+        "facets": [
+          {
+            "id": "q1.operating_models",
+            "kind": "list",
+            "label": "Operating models",
+            "answered": true,
+            "evidence": [
+              "I've been building AgentHive for the past few months — a company where every executive role except Chairman (me) is filled by an AI agent built on Claude.",
+              "Today we activated our first \"engineering layer\" hire — a content operations agent that reports to our AI CEO.",
+              "That means we now have two organizational tiers of AI agents, with human oversight at the top."
+            ],
+            "citation_anchors": [
+              "[^2]"
+            ]
+          },
+          {
+            "id": "q1.agent_frameworks",
+            "kind": "list",
+            "label": "Open-source agent frameworks",
+            "answered": true,
+            "evidence": [
+              "I built four AI executives (CMO, COO, CPO, CFO), each one a Claude agent.",
+              "Claude imports vendor invoices from outlook into the ERP, codes, and saves to drafts.",
+              "Works extremely well, I'd say a Claude Max account is an easy replacement for 0.5 FTE administrator/AP clerk."
+            ],
+            "citation_anchors": [
+              "[^5]",
+              "[^18]"
+            ]
+          },
+          {
+            "id": "q1.practitioner_experience",
+            "kind": "text",
+            "label": "Practitioner experience",
+            "answered": true,
+            "evidence": [
+              "Claude imports vendor invoices from outlook into the ERP, codes, and saves to drafts."
+            ],
+            "citation_anchors": [
+              "[^18]"
+            ]
+          },
+          {
+            "id": "q1.failure_modes",
+            "kind": "list",
+            "label": "Failure modes",
+            "answered": true,
+            "evidence": [
+              "We don’t have agents autonomously running things and do not yet trust them to post, but we’re automating things as we go and will eventually circle back and assign more tasks to agents as we feel comfortable.",
+              "The hill I'm willing to die on is that AI doesn't take responsibility for its slop.",
+              "Completely ignoring the data in the ERP system is often garbage or incomplete and how maybe AI can’t yet replace my 15+ years of professional judgment necessary to ensure information is fully accurate and complete, and how sometimes half the battle is simply getting the data structured properly to ensure automation works effectively."
+            ],
+            "citation_anchors": [
+              "[^18]",
+              "[^17]"
+            ]
+          },
+          {
+            "id": "q1.csuite_roles",
+            "kind": "list",
+            "label": "C-suite roles covered",
+            "answered": true,
+            "evidence": [
+              "Today we activated our first \"engineering layer\" hire — a content operations agent that reports to our AI CEO.",
+              "I built four AI executives (CMO, COO, CPO, CFO), each one a Claude agent.",
+              "Apparently my CFO thinks AI should be able to prepare a full set of financial statements including footnote preparation, not to mention being the primary tool for reconciliations."
+            ],
+            "citation_anchors": [
+              "[^2]",
+              "[^5]",
+              "[^17]"
+            ]
+          }
+        ],
+        "question": "How do startups run AI agents as their C-suite (CEO staff, CFO, COO, CMO, CTO roles) in 2026?"
+      }
+    ],
+    "facets_total": 5,
+    "summary_line": "answered: operating models ✓, open-source agent frameworks ✓, practitioner experience ✓, failure modes ✓, c-suite roles covered ✓",
+    "fetch_quality": {
+      "pages_rejected": 7,
+      "evidence_rejected": 1
+    },
+    "answered_ratio": 1,
+    "relevance_gate": {
+      "status": "applied",
+      "units_kept": 310,
+      "units_judged": 913,
+      "units_dropped": 603,
+      "units_unjudged": 0
+    },
+    "facets_answered": 5,
+    "primary_sources": [],
+    "primary_source_cited": null
+  },
+  "evidence_coverage": {
+    "status": "partial",
+    "passed": true,
+    "sections_total": 24,
+    "sections_with_evidence": 16,
+    "evidence_gap_sections": 8,
+    "ratio": 0.667,
+    "gap_headings": [
+      "Research Findings 2",
+      "Research Findings 4",
+      "Research Findings 6",
+      "Research Findings 8",
+      "Research Findings 10",
+      "Research Findings 12",
+      "Research Findings 13",
+      "Research Findings 24"
+    ]
+  },
+  "program_status": "partial",
+  "source_coverage": {
+    "passed": false,
+    "entries": [
+      {
+        "mode": "cortex",
+        "passed": false,
+        "reasons": [
+          "needs 3 evidence items; found 1",
+          "needs 2 unique sources; found 1"
+        ],
+        "required": true,
+        "providers": [],
+        "discoveryCount": 1,
+        "uniqueSourceCount": 1
+      },
+      {
+        "mode": "telegram",
+        "passed": false,
+        "reasons": [
+          "needs 3 evidence items; found 0",
+          "needs 2 unique sources; found 0"
+        ],
+        "required": true,
+        "providers": [],
+        "discoveryCount": 0,
+        "uniqueSourceCount": 0
+      },
+      {
+        "mode": "web",
+        "passed": true,
+        "reasons": [],
+        "required": true,
+        "providers": [
+          "searxng",
+          "tavily"
+        ],
+        "discoveryCount": 227,
+        "uniqueSourceCount": 227
+      },
+      {
+        "mode": "x",
+        "passed": false,
+        "reasons": [
+          "needs 2 discoveries; found 0",
+          "needs 2 unique sources; found 0"
+        ],
+        "required": true,
+        "providers": [],
+        "discoveryCount": 0,
+        "uniqueSourceCount": 0
+      },
+      {
+        "mode": "reddit",
+        "passed": true,
+        "reasons": [],
+        "required": true,
+        "providers": [
+          "reddit",
+          "searxng"
+        ],
+        "discoveryCount": 55,
+        "uniqueSourceCount": 55
+      },
+      {
+        "mode": "youtube",
+        "passed": true,
+        "reasons": [],
+        "required": true,
+        "providers": [
+          "searxng",
+          "tavily"
+        ],
+        "discoveryCount": 17,
+        "uniqueSourceCount": 17
+      },
+      {
+        "mode": "github",
+        "passed": true,
+        "reasons": [],
+        "required": true,
+        "providers": [
+          "github"
+        ],
+        "discoveryCount": 51,
+        "uniqueSourceCount": 51
+      },
+      {
+        "mode": "community",
+        "passed": false,
+        "reasons": [
+          "needs 2 discoveries; found 1",
+          "needs 2 unique sources; found 1"
+        ],
+        "required": true,
+        "providers": [
+          "searxng"
+        ],
+        "discoveryCount": 1,
+        "uniqueSourceCount": 1
+      }
+    ],
+    "missingModes": [
+      "cortex",
+      "telegram",
+      "x",
+      "community"
+    ]
+  },
+  "lanes_source": "default",
+  "lane_coverage": {
+    "kind": "deep",
+    "lanes_source": "default",
+    "requested_lanes": [
+      "cortex",
+      "telegram",
+      "web",
+      "x",
+      "reddit",
+      "youtube",
+      "github",
+      "community"
+    ],
+    "entries": [
+      {
+        "lane": "cortex",
+        "required": false,
+        "status": "cited",
+        "found": 1,
+        "read": 1,
+        "cited": 1,
+        "providers": [],
+        "reasons": [
+          "needs 3 evidence items; found 1",
+          "needs 2 unique sources; found 1"
+        ]
+      },
+      {
+        "lane": "telegram",
+        "required": false,
+        "status": "empty",
+        "found": 0,
+        "read": 0,
+        "cited": 0,
+        "providers": [],
+        "reasons": [
+          "needs 3 evidence items; found 0",
+          "needs 2 unique sources; found 0"
+        ]
+      },
+      {
+        "lane": "web",
+        "required": false,
+        "status": "cited",
+        "found": 227,
+        "read": 0,
+        "cited": 3,
+        "providers": [
+          "searxng",
+          "tavily"
+        ],
+        "reasons": []
+      },
+      {
+        "lane": "x",
+        "required": false,
+        "status": "empty",
+        "found": 0,
+        "read": 0,
+        "cited": 0,
+        "providers": [],
+        "reasons": [
+          "needs 2 discoveries; found 0",
+          "needs 2 unique sources; found 0"
+        ]
+      },
+      {
+        "lane": "reddit",
+        "required": false,
+        "status": "cited",
+        "found": 55,
+        "read": 0,
+        "cited": 10,
+        "providers": [
+          "reddit",
+          "searxng"
+        ],
+        "reasons": []
+      },
+      {
+        "lane": "youtube",
+        "required": false,
+        "status": "cited",
+        "found": 17,
+        "read": 0,
+        "cited": 1,
+        "providers": [
+          "searxng",
+          "tavily"
+        ],
+        "reasons": []
+      },
+      {
+        "lane": "github",
+        "required": false,
+        "status": "cited",
+        "found": 51,
+        "read": 0,
+        "cited": 6,
+        "providers": [
+          "github",
+          "searxng"
+        ],
+        "reasons": []
+      },
+      {
+        "lane": "community",
+        "required": false,
+        "status": "found",
+        "found": 1,
+        "read": 0,
+        "cited": 0,
+        "providers": [
+          "searxng"
+        ],
+        "reasons": [
+          "needs 2 discoveries; found 1",
+          "needs 2 unique sources; found 1"
+        ]
+      }
+    ],
+    "lanes_cited": 5,
+    "lanes_empty": [
+      "telegram",
+      "x",
+      "community"
+    ],
+    "verdict": "ok",
+    "reason": "5 of 8 lanes cited"
+  },
+  "evidence_funnel": {
+    "pageBudget": 192,
+    "extractWaves": 2,
+    "claimsExtracted": 396,
+    "claimsValidated": 396,
+    "quotesExtracted": 861,
+    "quotesValidated": 860,
+    "sourcesExtracted": 54,
+    "sourcesNotNeeded": 48,
+    "sourcesWithContent": 102,
+    "sectionsBelowTarget": 3,
+    "sourcesSkippedForCost": 0,
+    "sourcesSkippedForBudget": 0,
+    "sourcesWithoutVerifiableText": 0,
+    "sourcesWithNoValidatedEvidence": 3
+  },
+  "profile_coverage": null,
+  "private_manifest": {
+    "asOf": "2026-11-28",
+    "coverage": {
+      "byMode": {
+        "cortex": {
+          "evidenceCount": 1,
+          "uniqueSourceCount": 1
+        },
+        "telegram": {
+          "evidenceCount": 0,
+          "uniqueSourceCount": 0
+        }
+      },
+      "bySourcePack": {
+        "mode-cortex": {
+          "evidenceCount": 1,
+          "uniqueSourceCount": 1
+        }
+      },
+      "evidenceCount": 1,
+      "uniqueSourceCount": 1
+    },
+    "evidence": [
+      {
+        "id": "ev_c263f82749f5498da5842f70",
+        "lane": "private_cortex",
+        "lineage": {
+          "record_id": "29f82314-6254-450a-b01b-7217cd97956e",
+          "adapter_id": "ora-cortex-braintied",
+          "rank_score": 0.00645161280408502,
+          "record_type": "research_discovery"
+        },
+        "sourceRef": "cortex://research-discoveries/29f82314-6254-450a-b01b-7217cd97956e",
+        "contentRef": "cortex://research-discoveries/29f82314-6254-450a-b01b-7217cd97956e",
+        "visibility": "private",
+        "publishedAt": "2026-09-18T12:00:00+00:00",
+        "retrievedAt": "2026-11-28T07:52:09.867Z",
+        "sourcePackId": "mode-cortex",
+        "contentSha256": "3d7eefc31a1c604aa8fe5f571ee0856e169ce225712074c1746875bdf6adc5d4",
+        "sourceKeySha256": "18145611a8ac33090d203b96af8273c26b1770cafd5467e308d559c5accd7d84"
+      }
+    ],
+    "failures": [],
+    "adapterId": "ora-cortex-braintied",
+    "profileRef": null,
+    "visibility": "trusted_local",
+    "dataBoundary": "public_report_and_private_manifest_separate"
+  },
+  "trusted_output": "/Users/g/Development/research/2026-11-28-agentic-c-suite/2026-11-28-default-lanes-test-deep.private-appendix.json"
+}

@@ -1,0 +1,122 @@
+[Reddit] event {}
+[Reddit] event {
+  query: { bytes: 32, redacted: true },
+  count: 7,
+  sorts: { redacted: true },
+  timeFilter: { bytes: 3, redacted: true }
+}
+[Reddit] event { url: { bytes: 60, redacted: true } }
+[YouTubeTranscript] event { videoId: { bytes: 11, redacted: true }, count: 11 }
+research free: wrote 5 raw bodies to /Users/g/Development/research/2026-11-28-agentic-c-suite/free-web-raw.md
+corpus: not captured. To file it: research free --capture --volatility <news|fast|annual|regulatory|evergreen> --out <file.md> "agentic C-suite AI agent executives running startups 2026 github substack"
+{
+  "query": "agentic C-suite AI agent executives running startups 2026 github substack",
+  "paid": false,
+  "plan": {
+    "mode": "searxng_then_extract",
+    "pick": {
+      "tool": "github",
+      "reason": "Code lane. Public GitHub, not Tavily.",
+      "next": "GitHub search / gh",
+      "paid": false
+    },
+    "extractLimit": 3,
+    "paidNext": "If these pages are thin: research --estimate. If a specific URL bot-walled: Tavily extract on that URL."
+  },
+  "hits": [
+    {
+      "title": "It's Not Just Big Tech. Mastercard Is Running the AI Race — And...",
+      "url": "https://www.linkedin.com/pulse/its-just-big-tech-mastercard-running-ai-race-setting-pace-panda--2jpuf",
+      "snippet": "Virtual C-Suite: Agentic AI That Goes Beyond Payments. Perhaps the clearest sign of how far Mastercard's ambitions extend is Virtual C-Suite, announced in March 2026 as an extension of Agent Suite.",
+      "score": 8
+    },
+    {
+      "title": "The Rise of the Agentic C-Suite. When AI Stops Assisting... | Medium",
+      "url": "https://medium.com/@jsutton_46777/the-rise-of-the-agentic-c-suite-77ba803f1ce1",
+      "snippet": "When AI Stops Assisting and Starts Deciding. By James D. Sutton | February 2026.As agentic AI absorbs executive functions across every industry, the human contribution won’t disappear. It’ll distill. Every automated layer makes the remaining human decisions more consequential.",
+      "score": 7
+    },
+    {
+      "title": "Agentic C-Suite Leadership: Leading Autonomous AI in 2026...",
+      "url": "https://matrixlabx.com/agentic-c-suite-leadership/",
+      "snippet": "Discover how agentic AI is transforming C-suite leadership in 2026. Learn strategies for CIOs and CTOs to lead autonomous enterprise transformation. Key Takeaways. Agentic AI enables autonomous decision-making and execution. The C-suite is shifting from operators to orchestrators.",
+      "score": 6
+    },
+    {
+      "title": "GitHub - panaversity/learn-agentic-ai: Learn Agentic AI using Dapr...",
+      "url": "https://github.com/panaversity/learn-agentic-ai",
+      "snippet": "Logic: Agentic AI relies on stateful, low-latency agents. Dapr Agents, built on the actor model, can represent 10 million users as actors, distributed across a Kubernetes cluster. Dapr’s state management (e.g., Redis) and pub/sub messaging (e.g., Kafka)...",
+      "score": 5
+    },
+    {
+      "title": "How to build an agentic C-Suite with Google Cloud ADK and Cloud Run",
+      "url": "https://www.youtube.com/watch?v=6nofrnjOCNI",
+      "snippet": "No theoretical slides here; just a clean, end-to-end implementation showing how to orchestrate multiple LLM-powered agents to run a virtual company board. We break down the architecture of the Agentic C-Suite, showing how to set up the decision-making loops...",
+      "score": 5
+    },
+    {
+      "title": "OpenAI Agents SDK",
+      "url": "https://openai.github.io/openai-agents-python/",
+      "snippet": "The OpenAI Agents SDK enables you to build agentic AI apps in a lightweight, easy-to-use package with very few abstractions. It's a production-ready upgrade of our previous experimentation for agents, Swarm. The Agents SDK has a very small set of primitives",
+      "score": 5
+    },
+    {
+      "title": "The Anatomy of Autonomy: Why Agents are the next AI Killer App after ChatGPT",
+      "url": "https://latent.space/",
+      "snippet": "The Anatomy of Autonomy: Why Agents are the next AI Killer App after ChatGPT Auto-GPT/BabyAGI Executive Summary, a Brief History of Autonomous Agentic AI, and Predictions for Autonomous Future",
+      "score": 5
+    },
+    {
+      "title": "How do you build a BI agent that doesn't embarrass you in front of the C-suite?",
+      "url": "https://www.reddit.com/r/LangChain/comments/1u553e4/how_do_you_build_a_bi_agent_that_doesnt_embarrass/",
+      "snippet": "How would you structure an AI agent that queries a data warehouse and answers business questions for executive leadership? Looking for advice on architecture (SQL agent vs RAG vs hybrid approaches), frameworks/tools that work well in production, handling complex or ambiguous questions, ensuring accurate query generation, and best practices for presenting insights to non-technical stakeholders. Any lessons learned (and pitfalls to avoid) from real deployments would be greatly appreciated.",
+      "score": 6
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://www.linkedin.com/pulse/its-just-big-tech-mastercard-running-ai-race-setting-pace-panda--2jpuf",
+      "title": "It's Not Just Big Tech. Mastercard Is Running the AI Race — And Setting the Pace.",
+      "chars": 37092,
+      "error": null
+    },
+    {
+      "url": "https://medium.com/@jsutton_46777/the-rise-of-the-agentic-c-suite-77ba803f1ce1",
+      "title": "The Rise of the Agentic C-Suite. When AI Stops Assisting and Starts… | by James D. Sutton | Medium",
+      "chars": 13893,
+      "error": null
+    },
+    {
+      "url": "https://matrixlabx.com/agentic-c-suite-leadership/",
+      "title": "About MatrixLabX: AI sales agents on Google Cloud | MatrixLabX",
+      "chars": 14475,
+      "error": null
+    },
+    {
+      "url": "https://www.reddit.com/r/LangChain/comments/1u553e4/how_do_you_build_a_bi_agent_that_doesnt_embarrass/",
+      "title": "How do you build a BI agent that doesn't embarrass you in front of the C-suite?",
+      "chars": 4399,
+      "error": null,
+      "lane": "reddit",
+      "text": "# How do you build a BI agent that doesn't embarrass you in front of the C-suite?\n\n**Author:** u/Wizardberdan | **Subreddit:** r/LangChain | **Upvotes:** 11 | **Comments:** 12\n\n## Post Body\n\nHow would you structure an AI agent that queries a data warehouse and answers business questions for executive leadership? Looking for advice on architecture (SQL agent vs RAG vs hybrid approaches), frameworks/tools that work well in production, handling complex or ambiguous questions, ensuring accurate query generation, and best practices for presenting insights to non-technical stakeholders. Any lessons learned (and pitfalls to avoid) from real deployments would be greatly appreciated.\n\n## Top Comments\n\n**u/cordialgerm** (3 upvotes, top)\n\nWe're in the process of beta testing our own BI agent. A couple things we've learned along the way:\n\n- models can create SQL very well. It's not a question of whether the SQL works, but whether the agent has the context it needs to understand all the nuances of your business and the available schema\n- invest heavily in giving business context to the agent through targeted skills\n- focus the agent on specific gold tables and don't let it run wild on any possible table\n- the quality of the agent's responses is heavily tied to how clean and easy the underlying data is to work with\n- accuracy is much more important than speed, so focus the system on validation, planning, sanity checking\n- the agent needs to know its limits - create a triage system so the agent can analyze whether it's capable of and allowed to answer a question being posed to it\n\n\nAnd something that has been immensely helpful - dogfood the agent within your own data team. If your data scientists and analysts are using it, they'll contribute the fixes tonthe underlying skills and docs you need to kickstart the whole project.\n\n---\n\n**u/PretendMoment8073** (2 upvotes, useful)\n\nThis is a good start , just to add my own experience with this , im using deep agents for a real estate crm and marekting saas applocation , we have memgraph for memory and pgvectore for semantic searches , also tools that abstract our database behind the proper auth and tenant roles. \n\n We used subagents to define the responsibilties very clearly , also used skills and let each subagents has its own skills sets. Also for tools make sure you define a tool search tool for the agents so that u can have plenty of tools without polluting the context. \n\n\n---\n\n**u/Outside-Risk-8912** (1 upvotes, useful)\n\nAre you open to buying or building is the only option? If buy is an option try Amazon Quicksuite. If you want to build I would suggest checking wren ai(https://www.getwren.ai/ ) open source. We have used wren ai within AgentSwarms for the BI Agent part in our tool [agentswarms.fyi](http://agentswarms.fyi) (It's for educational purpose only but quite accurate)\n\n---\n\n**u/Working-Original-822** (2 upvotes, useful)\n\nTreat SQL generation as a compiler step, not the product. Put a semantic layer in front of the warehouse with vetted metrics, allowed joins, row limits, and named business definitions, then make the model choose from that surface area. Raw text-to-SQL looks great in demos and then falls apart on ambiguous exec questions or weird schema edge cases.\n\n\n\nThe part that saves you in production is forcing the agent to show the generated query, assumptions, and confidence, then route low-confidence stuff to human review instead of bluffing.\n\n---\n\n**u/SpareIntroduction721** (1 upvotes, noise)\n\nWhich a broad question.\n\nFor me it’s all about having data.  \nThen being realistic.\n\nFast - Accurate - Smart\n\nYou cannot have them all.\n\nBy this I mean. If you want an AI agent to actually reason and answer business decisions it takes time.\n\nSome leadership expect answers faster than 10 seconds. And for us, just calling the azure model takes anywhere from 2-3 seconds, take that with Auth, tools, etc etc   \nYou can easily go past just 10 seconds before EVEN beginning to reason.\n\n---\n\n**u/pantry_path** (1 upvotes, noise)\n\nexecutives will forgive \"I don't know\" but not confident wrong answers, so I'd spend more time on validation, lineage, and ambiguity handling than on making the agent sound smart.\n\n---\n\n**u/chinawcswing** (1 upvotes, noise)\n\nThis is the great thing about AI in today's professional landscape, you can build any useless AI product and the C-suite will be happy.\n\n---\n",
+      "truncated": false
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=6nofrnjOCNI",
+      "title": "6nofrnjOCNI",
+      "chars": 4810,
+      "error": null,
+      "lane": "youtube",
+      "text": "What happens when you replace a million dollars of executive salaries with AI agents? >> You get an automated seuite running on Google [music] Cloud for $10 a month. Let's show you how it works. [music]\n\n>> Welcome to the show. What do you do? >> Thanks, Martin. I'm a Google developer expert in cloud and Google cloud ambassador in a IML. I run a consulting company called Coreex Consulting and I help startups build and scale in the cloud. >> So you know a thing or two about AI. Can we replace business executives with AI agents? >> Well, I did it for a fious company. I wanted to see how well AI agents can automate highlevel decision making based on incoming data and I'm actually using this automated seuite for one of my side businesses. I've also started providing\n\nit to a few small businesses that I know personally. >> So a group of agents can make informed business decisions. Organizations and people make highlevel decisions based on incoming data all the time. Once you get it right, you can build an app of any kind of decision making. >> How did it go? Uh were the decisions any good? >> Great question Martin and I'm glad you asked. So rather than answering that question myself, let me show you the application in action. Here we are using the team to build an Asia-Pacific expansion strategy for a B2B cloud startup. I've already uploaded our\n\nbusiness context and competitor data as markdown files. Now let's convey the board and the orchestrator is immediately delegating tasks to the various officers on the board. >> That's exactly right. Each agent analyzes the landscape from their domain. The cso identifies market gaps. The CMO plans positioning. The CFO evaluates the financial runway and so on.\n\n>> And now you're reviewing the individual findings down there. >> That's right. So, I'm the human in the loop. I can tweak each offic's findings or reject any assumption before anything gets finalized. >> Yeah, I can see how that human sandy check is helpful for real world business decisions. And what's the final outputs on? >> So the orchestrator synthesizes everything into an executive brief. Here is our dualprong strategy. Aggressive AI feature comparison against competitor A paired [snorts] with enterprise support messaging against competitor B complete with risks and next steps.\n\n>> That is so cool. What else can this app do? >> Well, it really comes down to your prompts and tools. You could build a real estate advisor, for example, where agents analyze market competition, interest rates, and tax impacts, or an end-to-end marketing team that crafts ad creatives and automatically launches the campaigns via API. >> You mentioned before we turned on the cameras that you used uh Google's uh agent development kit, ADK. Uh tell us more about that. Well, the EDK is a very easy way to build [clears throat] multiple agents and let them talk to each other. All the plumbing is already there. I just have to create the agents,\n\nwhich is mostly creating their prompts. >> And how would you measure the quality of an app like this? >> Great question, Martin. I would test each agent against a golden data set. The ADK makes this easy. And there is a whole section in the documents about how to do it. There's also a great blog post and a video about it. >> Very good. I will include the links to those resources uh from the description below. Now, you've run this application on Cloud Run. How much did it cost?\n\n>> Nothing. Pretty much nothing. It costs you nothing until you actually start using the agents because it runs on Cloud Run which is a completely serverless service. So to give you an idea, I run about five to six marketing campaigns per month on this application. The app generates about 20 ad creatives with a few back and forths between the user and the agents. That costs me around roughly 7 to 10 US per month.\n\n>> Well, your app looks very useful. Can people download it and play with it? >> Oh, yes, of course. It's open source. You [clears throat] can download it, deploy it to your own Google Cloud account and play with it. >> Excellent. I will include the link to your repo in the video description below. Now, what are the takeaways? So, here is what I learned when I built this. You can automate repetitive tasks that give you output based on incoming data using agents.\n\nADK is a great tool for building these agents and Cloudr run is a great place to run agents in cloud because it's serless and it cost you very little. >> Excellent. Thanks for joining me today and >> thanks for having me Martin >> and thank you everyone for watching. If you have any questions for Anomal or me, please let us know in the comments. Also do let me know what you thought of today's episode. >> [snorts] >> I read every single comment.\n\nUntil next time. [music]",
+      "truncated": false
+    }
+  ],
+  "lanes": {
+    "reddit": {
+      "status": "ok",
+      "count": 1
+    }
+  },
+  "enough": true,
+  "reason": "5 on-topic page(s) with ≥80 chars. Free path produced text."
+}
